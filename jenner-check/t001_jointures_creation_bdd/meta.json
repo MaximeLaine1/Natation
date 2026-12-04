@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_jointures_creation_bdd",
+  "source_file": "jointures_creation_bdd.sas",
+  "source_blob_sha": "dd368b69def594ba1c46d4f0c15b61d19bb68107",
+  "source_commit": "74c9c05bcd0218bf7eb8b18189864a1ae6865a7d",
+  "notes": "Joins participants/structures/regions/departements, converts times, removes duplicates. The first 30 participant rows and the repo's other CSVs are written to the work library by data steps; hardcoded C:\\ paths point there. Analysis steps unchanged."
+}

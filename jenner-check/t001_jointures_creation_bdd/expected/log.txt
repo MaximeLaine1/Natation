@@ -1,0 +1,184 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let lib_dir=%sysfunc(pathname(work));
+4
+5          /* donnees d'exemple: extraits des CSV du depot, ecrits dans le repertoire de travail */
+6          data _null_;
+7            file "&lib_dir./participants.csv";
+8            input;
+9            put _infile_;
+10         datalines;
+42         ;
+43         run;
+NOTE: DATA _null_
+
+NOTE: Writing to file '/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/participants.csv' (/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/participants.csv)
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+44
+45         data _null_;
+46           file "&lib_dir./structures.csv";
+47           input;
+48           put _infile_;
+49         datalines;
+87         ;
+88         run;
+NOTE: DATA _null_
+
+NOTE: Writing to file '/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/structures.csv' (/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/structures.csv)
+NOTE: Processing inline DATALINES (37 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+89
+90         data _null_;
+91           file "&lib_dir./regions.csv";
+92           input;
+93           put _infile_;
+94         datalines;
+115        ;
+116        run;
+NOTE: DATA _null_
+
+NOTE: Writing to file '/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/regions.csv' (/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/regions.csv)
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        data _null_;
+119          file "&lib_dir./departements-region.csv";
+120          input;
+121          put _infile_;
+122        datalines;
+224        ;
+225        run;
+NOTE: DATA _null_
+
+NOTE: Writing to file '/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/departements-region.csv' (/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/departements-region.csv)
+NOTE: Processing inline DATALINES (101 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+226
+227        %let lib="&lib_dir.";
+228        libname piscine &lib.;
+NOTE: Library PISCINE assigned path=/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e.
+229
+230        /*importation des tables*/
+231        proc import datafile="&lib_dir./regions.csv" dbms=csv
+232        	out = piscine.regions replace;
+233        run;
+NOTE: PROC IMPORT datafile=/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/regions.csv out=PISCINE.REGIONS
+
+19 rows created in PISCINE.REGIONS from /tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/regions.csv.
+NOTE: PISCINE.REGIONS data set was successfully created.
+234        proc import datafile="&lib_dir./participants.csv" dbms=csv
+235        	out = piscine.participants replace;
+236        run;
+NOTE: PROC IMPORT datafile=/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/participants.csv out=PISCINE.PARTICIPANTS
+
+30 rows created in PISCINE.PARTICIPANTS from /tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/participants.csv.
+NOTE: PISCINE.PARTICIPANTS data set was successfully created.
+237        proc import datafile="&lib_dir./structures.csv" dbms=csv
+238        	out = piscine.structures replace;
+239        run;
+NOTE: PROC IMPORT datafile=/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/structures.csv out=PISCINE.STRUCTURES
+
+36 rows created in PISCINE.STRUCTURES from /tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/structures.csv.
+NOTE: PISCINE.STRUCTURES data set was successfully created.
+240        proc import datafile="&lib_dir./departements-region.csv" dbms=csv
+241        	out = piscine.departement replace;
+242        run;
+NOTE: PROC IMPORT datafile=/tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/departements-region.csv out=PISCINE.DEPARTEMENT
+
+99 rows created in PISCINE.DEPARTEMENT from /tmp/work/r_c2d94a861d1a479da2c4927196a8e5b9/work/b6132450-cdd7-4067-8b7b-93394a7e280e/departements-region.csv.
+NOTE: PISCINE.DEPARTEMENT data set was successfully created.
+243        data piscine.dep_numero;
+244        set piscine.departement;
+245        dep_name= upcase(dep_name);
+246        keep dep_name num_dep;
+247        run;
+NOTE: DATA PISCINE.DEP_NUMERO
+
+
+NOTE: There were 99 observations read from the data set PISCINE.DEPARTEMENT.
+NOTE: The data set PISCINE.DEP_NUMERO has 99 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+248
+249        /*importation réussie, jointures des tables*/
+250
+251        proc sql;
+252        create table base as
+253        select  a.structure, b.departement, c.region, nom_prenom, temps, rang, genre, annee_naissance, format_epreuve,epreuve, date_fr, points_ffn, points_fina, nationalite, num_dep as id_dep
+254
+255        from 	piscine.participants as a
+256        			left join piscine.structures as b on a.structure=b.structure
+257        			left join piscine.regions as c on b.departement = c.departement
+258        			left join piscine.dep_numero as d on c.departement=d.dep_name
+259        order by epreuve, format_epreuve,rang;
+260
+261        quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.BASE created, with 30 rows and 15 columns.
+NOTE: PROC SQL statement used.
+262        /*convertir temps en num, time exprimée en x minutes*/
+263        data piscine.bdd;
+264        set base;
+265        minute=input(substr(temps,1,2),comma12.);
+266        seconde=input(substr(temps,4,2),comma12.);
+267        centieme=input(substr(temps,7,2),comma12.);
+268        time = minute+seconde/60+centieme/600;
+269        keep rang time epreuve format_epreuve date_fr nom_prenom genre nationalite annee_naissance points_ffn structure region departement id_dep;
+270
+271        run;
+NOTE: DATA PISCINE.BDD
+
+
+NOTE: There were 30 observations read from the data set WORK.BASE.
+NOTE: The data set PISCINE.BDD has 30 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+272        /*supprimer les doublons, il reste 986 obs*/
+273        proc sort data=piscine.bdd noduprecs;
+274        by _ALL_;
+275        run;
+NOTE: PROC SORT data=PISCINE.BDD
+
+NOTE: There were 30 observations read from the data set PISCINE.BDD.
+NOTE: 3 duplicate observations were deleted.
+NOTE: The data set PISCINE.BDD has 27 observations and 14 variables.
+NOTE: PROC SORT statement used.
+276        /*trier les obs par id dep*/
+277        proc sort data=piscine.bdd;
+278        by id_dep;
+279        run;
+NOTE: PROC SORT data=PISCINE.BDD
+
+NOTE: There were 27 observations read from the data set PISCINE.BDD.
+NOTE: The data set PISCINE.BDD has 27 observations and 14 variables.
+NOTE: PROC SORT statement used.
+280        proc print data=piscine.bdd;
+281        run;
+NOTE: PROC PRINT data=PISCINE.BDD
+
+
+NOTE: There were 27 observations read from the data set PISCINE.BDD.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+282
+283        /*supprimer la librairie*/
+284        libname piscine clear;
+NOTE: Library PISCINE cleared.
