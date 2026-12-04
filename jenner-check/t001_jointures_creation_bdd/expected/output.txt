@@ -1,0 +1,95 @@
+                                                   The Jenner System                17:32 Friday, December 4, 2026     1
+
+
+   Obs    STRUCTURE                            DEPARTEMENT           REGION                     NOM_PRENOM
+
+     1    ANGERS NATATION                      MAINE-ET-LOIRE        PAYS DE LA LOIRE           DONVAL Eléane
+     2    ANGERS NATATION                      MAINE-ET-LOIRE        PAYS DE LA LOIRE           DONVAL Eléane
+     3    ANGERS NATATION                      MAINE-ET-LOIRE        PAYS DE LA LOIRE           DONVAL Eléane
+     4    ANGERS NATATION                      MAINE-ET-LOIRE        PAYS DE LA LOIRE           ETIENNE Alice
+     5    STADE DE REIMS NATATION              MARNE                 GRAND-EST                  DENIS SMETT Valentine
+     6    STADE DE REIMS NATATION              MARNE                 GRAND-EST                  DENIS SMETT Valentine
+     7    MARCQ NATATION                       NORD                  HAUTS-DE-FRANCE            MUYLLE Cloé
+     8    BEAUVAISIS AQUATIC CLUB              OISE                  HAUTS-DE-FRANCE            LEVEAUX Enola
+     9    P.V GRANDVILLIERS NATATION           OISE                  HAUTS-DE-FRANCE            PORTEMAN Heloïse
+    10    P.V GRANDVILLIERS NATATION           OISE                  HAUTS-DE-FRANCE            PORTEMAN Heloïse
+    11    CN COURRIÈRES                        PAS-DE-CALAIS         HAUTS-DE-FRANCE            DUROT Lea
+    12    CN COURRIÈRES                        PAS-DE-CALAIS         HAUTS-DE-FRANCE            DUROT Lea
+    13    C.N OZOIR-LA-FERRIERE                SEINE-ET-MARNE        ILE-DE-FRANCE              MORICELLY Clara
+    14    C.N OZOIR-LA-FERRIERE                SEINE-ET-MARNE        ILE-DE-FRANCE              RENAULT Lilou
+    15    C.N OZOIR-LA-FERRIERE                SEINE-ET-MARNE        ILE-DE-FRANCE              TROMPETTE Melora
+    16    C.N OZOIR-LA-FERRIERE                SEINE-ET-MARNE        ILE-DE-FRANCE              TROMPETTE Melora
+    17    C.N OZOIR-LA-FERRIERE                SEINE-ET-MARNE        ILE-DE-FRANCE              TROMPETTE Melora
+    18    AMIENS METROPOLE NAT.                SOMME                 HAUTS-DE-FRANCE            FORE Valentine
+    19    SC ABBEVILLOIS NATATION TRIATHLON    SOMME                 HAUTS-DE-FRANCE            LANGUE Camille
+    20    SC ABBEVILLOIS NATATION TRIATHLON    SOMME                 HAUTS-DE-FRANCE            LANGUE Camille
+    21    U.S CRETEIL NATATION                 VAL-DE-MARNE          ILE-DE-FRANCE              MOLUH Mary-Ambre
+    22    U.S CRETEIL NATATION                 VAL-DE-MARNE          ILE-DE-FRANCE              MOLUH Mary-Ambre
+    23    U.S CRETEIL NATATION                 VAL-DE-MARNE          ILE-DE-FRANCE              MOLUH Mary-Ambre
+    24    AAS SARCELLES NATATION 95            VAL-D'OISE            ILE-DE-FRANCE              HOSSI BURNIER Noémie
+    25    CANETON CLUB DE BEAUMONT             VAL-D'OISE            ILE-DE-FRANCE              AIGOUY Léa
+    26    CANETON CLUB DE BEAUMONT             VAL-D'OISE            ILE-DE-FRANCE              AIGOUY Léa
+    27    CANETON CLUB DE BEAUMONT             VAL-D'OISE            ILE-DE-FRANCE              JARILLOT Elodie
+
+                             ANNEE_                                                            POINTS_
+   Obs    RANG    GENRE    NAISSANCE    FORMAT_EPREUVE    EPREUVE                   DATE_FR      FFN      NATIONALITE
+
+     1      2       F         2004      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022      1142         FRA
+     2      3       F         2004      Finale A          50 Nage Libre Dames    21/01/2022      1133         FRA
+     3      3       F         2004      Séries            50 Nage Libre Dames    21/01/2022      1132         FRA
+     4     10       F         2007      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022       998         FRA
+     5      6       F         2006      Finale A          50 Nage Libre Dames    21/01/2022      1019         FRA
+     6      7       F         2006      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022      1020         FRA
+     7      9       F         2005      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022       999         FRA
+     8     16       F         2002      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022       911         FRA
+     9      8       F         2003      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022      1020         FRA
+    10      8       F         2003      Finale A          50 Nage Libre Dames    21/01/2022       978         FRA
+    11      5       F         2003      Finale A          50 Nage Libre Dames    21/01/2022      1021         FRA
+    12      6       F         2003      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022      1052         FRA
+    13     12       F         2006      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022       972         FRA
+    14     15       F         2005      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022       928         FRA
+    15      2       F         2005      Finale A          50 Nage Libre Dames    21/01/2022      1181         FRA
+    16      2       F         2005      Séries            50 Nage Libre Dames    21/01/2022      1143         FRA
+    17      3       F         2005      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022      1135         FRA
+    18     13       F         2007      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022       965         FRA
+    19      5       F         2005      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022      1065         FRA
+    20      7       F         2005      Finale A          50 Nage Libre Dames    21/01/2022      1017         FRA
+    21      1       F         2005      1/2 Finale (2)    50 Nage Libre Dames    21/01/2022      1182         FRA
+    22      1       F         2005      Finale A          50 Nage Libre Dames    21/01/2022      1240         FRA
+    23      1       F         2005      Séries            50 Nage Libre Dames    21/01/2022      1204         FRA
+    24     11       F         2006      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022       994         FRA
+    25      4       F         2004      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022      1070         FRA
+    26      4       F         2004      Finale A          50 Nage Libre Dames    21/01/2022      1074         FRA
+    27     14       F         2006      1/2 Finale (1)    50 Nage Libre Dames    21/01/2022       957         FRA
+
+          id_
+   Obs    dep      time
+
+     1     49    0.48667
+     2     49    0.50667
+     3     49    0.51000
+     4     49    0.53500
+     5     51    0.63167
+     6     51    0.62833
+     7     59    0.53167
+     8     60    0.60500
+     9     60    0.63000
+    10     60    0.58500
+    11     62    0.62667
+    12     62    0.55167
+    13     77    0.60000
+    14     77    0.56167
+    15     77    0.54667
+    16     77    0.48500
+    17     77    0.50333
+    18     80    0.61833
+    19     80    0.51833
+    20     80    0.48667
+    21     94    0.54500
+    22     94    0.56167
+    23     94    0.49500
+    24     95    0.54500
+    25     95    0.50833
+    26     95    0.49833
+    27     95    0.63667
+

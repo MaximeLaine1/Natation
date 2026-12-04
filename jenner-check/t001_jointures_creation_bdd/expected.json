@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:33:02.772555Z",
+  "_captured_run_id": "r_c2d94a861d1a479da2c4927196a8e5b9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.BASE created, with 30 rows and 15 columns.",
+    "NOTE: 3 duplicate observations were deleted.",
+    "NOTE: The data set PISCINE.BDD has 27 observations and 14 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
